@@ -3,16 +3,14 @@
 #include "Adafruit_MQTT_Client.h"
 
 /************************* CONFIGURACIÓN WIFI *********************************/
-//#define WLAN_SSID       "INGENIOM -2.4G"
-//#define WLAN_PASS       "sagravnomis"
-#define WLAN_SSID       "Movil_Cristian"
-#define WLAN_PASS       "Veneno76&&"
+#define WLAN_SSID       "Aqui el nombre de tu red wifi"
+#define WLAN_PASS       "Aqui la clave de tu red wifi"
 
 /************************* CONFIGURACIÓN ADAFRUIT IO **************************/
-#define AIO_SERVER      "io.adafruit.com"
+#define AIO_SERVER      "Aqui tu servidor adafruit"
 #define AIO_SERVERPORT  1883                   
-#define AIO_USERNAME    "fremencl"
-#define AIO_KEY         "aio_mkhI98bJFXMj9PVcJ5yKxYyIj9Gi"
+#define AIO_USERNAME    "tu usuario adafruit"
+#define AIO_KEY         "tu api key adafruit"
 
 /************************* ASIGNACIÓN DE PINES ********************************/
 const int pinVerde    = D1; // Bajo (<= 5)
